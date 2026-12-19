@@ -1,16 +1,32 @@
-# React + Vite
+# Прогноз погоди
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Односторінковий застосунок на React для перегляду погоди в будь-якому місті.
 
-Currently, two official plugins are available:
+## Можливості
+- Пошук міста за назвою
+- Поточна погода: температура, відчувається як, вологість, вітер
+- Прогноз на 7 днів
+- Перемикач °C / °F
+- Список обраних міст
+- Збереження налаштувань у localStorage
+- Окрема адреса для кожного міста (`/city/Київ`)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Технології
+- React, Vite
+- React Router
+- Open-Meteo API (геокодинг і прогноз, без ключа)
 
-## React Compiler
+## Запуск
+npm install
+npm run dev
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Застосунок відкриється на http://localhost:5173
 
-## Expanding the ESLint configuration
+## Структура
+- `src/components` - компоненти інтерфейсу
+- `src/pages` - сторінки (головна, місто, 404)
+- `src/hooks` - кастомні хуки `useWeather`, `useLocalStorage`
+- `src/utils` - допоміжні функції (коди погоди, одиниці виміру)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Автор
+Дорошенко Назар Олександрович, ІА-44
